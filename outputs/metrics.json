@@ -1,0 +1,44 @@
+{
+  "task_type": "classification",
+  "label": "direction",
+  "feature_columns": [
+    "return_1d",
+    "return_3d",
+    "return_5d",
+    "sma_5",
+    "sma_10",
+    "rsi_14",
+    "macd"
+  ],
+  "best_model": "RandomForestClassifier",
+  "results": {
+    "LogisticRegression": {
+      "cv_metrics": {
+        "test_accuracy": 0.48982035928143713,
+        "test_precision": 0.4683728510614529,
+        "test_recall": 0.6361278746981125
+      },
+      "test_metrics": {
+        "test_accuracy": 0.4302788844621514,
+        "test_precision": 0.5,
+        "test_recall": 0.08391608391608392
+      },
+      "predictions_path": "outputs\\predictions_LogisticRegression.csv",
+      "confusion_matrix_path": "outputs\\confusion_LogisticRegression.png"
+    },
+    "RandomForestClassifier": {
+      "cv_metrics": {
+        "test_accuracy": 0.49221556886227547,
+        "test_precision": 0.4708076586807854,
+        "test_recall": 0.6444249708303429
+      },
+      "test_metrics": {
+        "test_accuracy": 0.44621513944223107,
+        "test_precision": 0.5909090909090909,
+        "test_recall": 0.09090909090909091
+      },
+      "predictions_path": "outputs\\predictions_RandomForestClassifier.csv",
+      "confusion_matrix_path": "outputs\\confusion_RandomForestClassifier.png"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "strategy": {
+    "total_return": -0.0033701086181887607,
+    "cagr": -0.0033835126053892717,
+    "annualized_volatility": 0.01843788155471199,
+    "sharpe_ratio": -0.17465790156070338,
+    "max_drawdown": -0.01235382759164605
+  },
+  "buy_and_hold": {
+    "total_return": 0.3618410700236112,
+    "cagr": 0.363517749170023,
+    "annualized_volatility": 0.14149360326210794,
+    "sharpe_ratio": 2.2630490456100394,
+    "max_drawdown": -0.08888593635820041
+  },
+  "equity_curve_path": "outputs\\equity_curve_signals_RandomForestClassifier.csv",
+  "equity_plot_path": "outputs\\equity_curve_signals_RandomForestClassifier.png"
+}
